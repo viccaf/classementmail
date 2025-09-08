@@ -1,0 +1,13 @@
+{
+  "name": "n8n-gmail-agent",
+  "version": "1.0.0",
+  "description": "Agent Gmail basé sur n8n et LLaMA pour classer les mails et générer un Excel",
+  "main": "llama-classifier.js",
+  "scripts": {
+    "start": "n8n start"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "xlsx": "^0.18.5"
+  }
+}
